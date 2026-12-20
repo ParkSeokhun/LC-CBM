@@ -1,0 +1,30 @@
+{
+ "dataset": "cifar10",
+ "tag": "tcf_mix200s_d5_aux1",
+ "val_score": 0.7809055284079578,
+ "args": {
+  "data": "cifar10",
+  "ctype": "mix",
+  "K": 200,
+  "cov": "amortized",
+  "reg": 0.0,
+  "alpha": 1.0,
+  "epochs": 300,
+  "lr": 0.0001,
+  "bs": 64,
+  "M_mix": 10,
+  "M": 100,
+  "mixform": "shift",
+  "em_init": 1,
+  "lr_b": 0.001,
+  "wd": 0.0,
+  "drop": 0.5,
+  "independent": 0,
+  "aux_head": 1.0,
+  "early_stop": 0,
+  "es_crit": "ynll+cnll",
+  "eval_every": 10,
+  "ckpt_every": 10
+ },
+ "time": "2026-10-12 18:44:43"
+}

@@ -1,0 +1,30 @@
+{
+ "dataset": "cublf",
+ "tag": "tlfcub_mix200s_d0_aux1",
+ "val_score": 0.8110641539096832,
+ "args": {
+  "data": "cublf",
+  "ctype": "mix",
+  "K": 200,
+  "cov": "amortized",
+  "reg": 0.0,
+  "alpha": 1.0,
+  "epochs": 150,
+  "lr": 0.0001,
+  "bs": 64,
+  "M_mix": 10,
+  "M": 100,
+  "mixform": "shift",
+  "em_init": 1,
+  "lr_b": 0.001,
+  "wd": 0.0,
+  "drop": 0.0,
+  "independent": 0,
+  "aux_head": 1.0,
+  "early_stop": 0,
+  "es_crit": "ynll+cnll",
+  "eval_every": 10,
+  "ckpt_every": 10
+ },
+ "time": "2026-10-17 03:15:43"
+}

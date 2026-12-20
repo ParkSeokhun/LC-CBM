@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# generated / downloaded (not tracked)
+data/
+weights/
+results/
+logs/
+raw/cifar-10-batches-py/
+raw/cifar-100-python/
+raw/CUB_200_2011/
+raw/*.tar.gz
+raw/*.tgz
